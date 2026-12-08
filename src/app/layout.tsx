@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Al-Amin | Robotics Engineer & Innovator",
   description:
-    "Robotics Engineer and EEE student building technology that solves real-world problems. Projects include a bipedal robot, medicine dispenser, and smart pet feeder.",
+    "Robotics Engineer and EEE student building technology that solves real-world problems. Projects include a bipedal robot, medicine dispenser, smart pet feeder, solar tracker, and more.",
 };
 
 export default function RootLayout({
